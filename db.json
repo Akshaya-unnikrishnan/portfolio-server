@@ -1,0 +1,24 @@
+{
+  "profile": [
+    {
+      "id": "1",
+      "name": "Akshaya Unnikrishnan",
+      "firstName": "Akshaya",
+      "role": "React Developer",
+      "location": "Kochi, Kerala, India",
+      "email": "akshayaunnikrishnanau@gmail.com",
+      "github": "https://github.com/Akshaya-unnikrishnan",
+      "linkedin": "https://www.linkedin.com/in/akshaya-unnikrishnan/",
+      "intro": "I build thoughtful, responsive and engaging web experiences with React and modern frontend technologies.",
+      "availability": "Open to opportunities",
+      "resume": "/Akshaya_Resume.pdf",
+      "profileImage": "/images/profile.png"
+    }
+  ],
+  "skills": [],
+  "projects": [],
+  "experience": [],
+  "education": [],
+  "certifications": [],
+  "messages": []
+}
