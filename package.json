@@ -1,15 +1,15 @@
+
 {
   "name": "portfolio-server",
   "version": "1.0.0",
-  "description": "",
+  "description": "Portfolio JSON Server",
   "main": "index.js",
   "scripts": {
-  "start": "json-server db.json --host 0.0.0.0 --port $PORT"
-},
+    "start": "node server.js"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
     "json-server": "^1.0.0-beta.15"
   }
